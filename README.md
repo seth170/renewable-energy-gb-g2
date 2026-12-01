@@ -80,7 +80,6 @@ renewable-energy-gb-g2/
 │   ├── 01_member5_dataset_validation.ipynb
 │   ├── 01_member6_dataset_schema.ipynb
 │   ├── 02_member2_exploration.ipynb
-│   ├── 02_member3_missing_values.md
 │   ├── 02_member4_data_validity.ipynb
 │   ├── 02_member5_reusable_functions.ipynb
 │   ├── 03_member1_missing_values.ipynb
@@ -94,9 +93,12 @@ renewable-energy-gb-g2/
 │   ├── 04_member4_Category_Share_Chart.ipynb
 │   └── 04_member5_relationship.ipynb
 ├── report/
+|   ├── 02_member3_missing_values.md
 │   ├── 02_member4__quality_audit.md
 │   ├── 03_member2_data_types_documentation.md
-│   └── 04_member3_Histogram_interpretation.md
+│   ├── 04_member3_Histogram_interpretation.md
+|   ├── 04_member5_findings_summary.md  
+|   └── 05_member3_background_methodology_md
 ├── screenshots/
 │   ├── 01_member5_dataset_validation_output.png
 │   └── README.md
