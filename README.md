@@ -102,15 +102,13 @@ renewable-energy-gb-g2/
 ├── screenshots/
 │   ├── 01_member5_dataset_validation_output.png
 │   └── README.md
-├── visuals/
+└──   visuals/
 │   ├── 04_member1_demand_vs_renewables.png
 │   ├── 04_member2_timeseries_demand_renewables.png
 │   ├── 04_member3_actual_demand_Histogram.png
 │   ├── 04_member4_category_share_wind_solar.png
 │   └── 04_member5_renewables_vs_demand_scatter.png
-└── weekly_submissions/
-    └── week_1/
-        └── README.md
+
 ```
 
 `visuals/` contains five PNG visualisation files.
