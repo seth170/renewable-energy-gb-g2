@@ -98,7 +98,7 @@ renewable-energy-gb-g2/
 │   ├── 03_member2_data_types_documentation.md
 │   ├── 04_member3_Histogram_interpretation.md
 |   ├── 04_member5_findings_summary.md  
-|   └── 05_member3_background_methodology_md
+|   └── 05_member3_background_methodology.pdf
 ├── screenshots/
 │   ├── 01_member5_dataset_validation_output.png
 │   └── README.md
